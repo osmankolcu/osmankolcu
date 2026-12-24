@@ -12,10 +12,7 @@ Atatürk Üniversitesi'nde 3. sınıf öğrencisiyim. Backend geliştirme, veri 
 ![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![MATLAB](https://img.shields.io/badge/MATLAB-E16737?style=for-the-badge)
 
-## 📊 Üzerinde çalıştığım proje
-**Finansal Dashboard:** Harcamaları ve yatırımları tek ekrandan takip etmeyi hedefleyen uygulama.
-- Aylık harcama takibi
-- Türk ve Amerikan borsalarındaki yatırımların analizi
+
 
 ## 📫 İletişim
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/osman-kolcu-83301538b)
